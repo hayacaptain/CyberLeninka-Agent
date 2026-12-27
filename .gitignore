@@ -1,0 +1,17 @@
+data/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+venv/
+*.sqlite3*
+*.db
+.env.*
+.cache/
+models/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
